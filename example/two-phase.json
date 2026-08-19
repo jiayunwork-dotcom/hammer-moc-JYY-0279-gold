@@ -1,0 +1,11 @@
+{
+  "length": 2000,
+  "diameter": 0.6,
+  "wave_speed": 1200,
+  "friction": 0.015,
+  "reservoir_head": 80,
+  "initial_velocity": 2.0,
+  "close_time": 0.5,
+  "segments": 40,
+  "max_steps": 20000
+}
